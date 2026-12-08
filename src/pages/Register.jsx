@@ -213,7 +213,7 @@ export default function Register() {
             {/* Confirm password */}
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2">
-                Parolni takrorlang
+                Parolni takrorlang!
               </label>
 
               <div className="relative">
